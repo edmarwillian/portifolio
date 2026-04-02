@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    z-index: 0;
+    padding: 0;
+    color: inherit;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    min-width: fit-content;
+    justify-content: center;
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #0c0c0c, #172439);
+}
+
+.card {
+    padding: 20px;
+    max-width: 350px;
+    text-align: center;
+    border-radius: 12px;
+    background-color: #c6c6c6;
+    # box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+	box-shadow: 20px 20px 20px black;
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.card h1 {
+    margin: 10px 0 5px;
+    font-size: 24px;
+}
+
+.card h2 {
+    margin: 0 0 15px;
+    font-size: 18px;
+    color: #555;
+}
+
+.card p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.card ul {
+    gap: 10px;
+    padding: 0;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+
+.card ul li a {
+    color: white;
+    border-radius: 4px;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: inline-block;
+    background-color: #000000;
+    transition: background-color 0.3s;
+}
+
+.card ul li a:hover {
+    background-color: #1162cb;
+}
